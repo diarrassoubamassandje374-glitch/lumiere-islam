@@ -1,0 +1,25 @@
+LUMIÈRE DE L’ISLAM — GUIDE DE DÉMARRAGE
+
+1. Décompressez le dossier Lumiere_Islam.
+2. Ouvrez le dossier dans Visual Studio Code.
+3. Lancez index.html avec l’extension Live Server (recommandé).
+4. Une connexion Internet est nécessaire pour charger le texte du Coran, les traductions, les récitations audio et les horaires de prière.
+
+CONTENU INCLUS
+- Accueil avec pensées, motivations et rappels.
+- Espace de pratique : compteur de dhikr, invocations, horaires de prière et direction de la Qibla.
+- Lecteur du Coran : sélection des sourates, texte arabe, traduction française et audio par verset (services externes).
+- Apprentissage de l’arabe : 28 lettres et vocabulaire.
+- 99 noms d’Allah avec translittération et sens français courant.
+- 25 fiches de prophètes avec résumés pédagogiques et références coraniques.
+- Quiz islamique autonome avec banque de questions, choix de thèmes et niveaux.
+- Profil local, favoris, journal et progression enregistrés dans le navigateur.
+
+À SAVOIR
+- Le contenu pédagogique des prophètes est un résumé, pas une biographie exhaustive ni un tafsir. Pour approfondir, consulte les références coraniques et des ouvrages reconnus.
+- Les horaires de prière sont indicatifs et doivent être vérifiés localement.
+- Les données personnelles restent dans le stockage local du navigateur de cet appareil. Le code personnel du profil n’est pas un système de sécurité.
+- Les notifications web dépendent du navigateur, de ses autorisations et du mode d’hébergement. Elles ne constituent pas un service de notifications quotidiennes garanti lorsque le site est fermé.
+- Ce projet est une application originale, inspirée par des catégories de fonctionnalités courantes d’applications éducatives. Il ne reprend pas le code ni les contenus propriétaires de Layal.
+
+Bonne découverte !
